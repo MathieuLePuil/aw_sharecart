@@ -1,17 +1,16 @@
-# 🕒 PrestaShop CMS Page Reading Time
+# 🔗 PrestaShop Share Cart
 
-A lightweight PrestaShop module that displays the **estimated reading time** on CMS pages.  
-Perfect for blogs, articles, or any long CMS content — let your visitors know how long it will take to read!
+A lightweight PrestaShop module that allows customers to **share their shopping cart** with others using a simple link.  
+Perfect for gift lists, B2B reorders, or sending a pre-filled cart to friends or colleagues!
 
 ---
 
 ## ✨ Features
-- Automatically calculates the reading time based on CMS page content.
-- Configurable **words-per-minute (WPM)** speed (default: 200).
-- Choose display position: **top** or **bottom** of the CMS page.
-- Simple Smarty template for easy customization.
-- Multilingual support (translations included).
-- Lightweight, theme-friendly, no core override.
+- Generate a **shareable cart link** directly from the shopping cart page.
+- Copy-to-clipboard button with modern styling.
+- Works with both guest and registered customer carts.
+- Cart is fully restorable when opening the shared link.
+- Simple and lightweight: no overrides, no heavy dependencies.
 
 ---
 
@@ -25,30 +24,29 @@ The module has been tested and is fully compatible with the latest versions of P
 ## 📦 Installation
 1. Copy the module into your PrestaShop `/modules` directory:
    ```bash
-   /modules/aw_cmsreadtime/
+   /modules/aw_sharecart/
    ```
    <sub><sup>(📋 copy the line above and paste it in your terminal)</sup></sub>
 
 2. Install it from the Back Office:  
    **Modules > Module Manager > Upload a module**
-3. Once installed, configure it in the module settings.
+3. Once installed, a "Share Cart" option will appear on the shopping cart page.
 
 ---
 
-## ⚙️ Configuration
-From the Back Office, you can configure:
-- ✅ Enable/disable the module  
-- 📖 Reading speed (words per minute)  
-- 📍 Display position (top or bottom of the CMS content)  
+## ⚙️ Usage
+- Open your cart page as a customer.  
+- Click the **"Share Cart"** button.  
+- Copy the generated link and share it.  
+- Anyone opening the link will have the cart automatically restored.
 
 ---
 
 ## 🖼️ Front-Office Example
 ```text
-⏱ Estimated reading time: 3 min
+🔗 Share your cart
+[ Copy Link ]
 ```
-
-Displayed automatically on CMS pages depending on your configuration.
 
 ---
 
@@ -77,5 +75,5 @@ See the [LICENSE](LICENSE.txt) file for more details.
 ---
 
 ## 👨‍💻 Author
-**AltumWeb** – [https://altumweb.mathieulp.fr](https://altumweb.mathieulp.fr)
+**AltumWeb** – [https://altumweb.mathieulp.fr](https://altumweb.mathieulp.fr)  
 Contact: [contact@mathieulp.fr](mailto:contact@mathieulp.fr)
